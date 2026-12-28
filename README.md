@@ -2,6 +2,8 @@
 
 A small web application that recommends a destination from a traveler's budget, preferred climate, and preferred place type. The recommendation API uses predefined rules.
 
+<img src="https://raw.githubusercontent.com/sandeepklr12345-gif/sandeepklr12345-gif/58e17ee3f0b63732ab9feb02069dbad16c84ff58/metro/routes/coast.svg" width="100%" alt="" />
+
 ## Features
 
 - Choose a low, medium, or high budget.
